@@ -7,7 +7,7 @@ Before a release, the following must be done:
 Build both a wheel and a source package:
 
 1. Build wheel with: ``python setup.py bdist_wheel``
-2. Build source package with: python setup.py sdist``
+2. Build source package with: ``python setup.py sdist``
 
 Test source packages by installing each in a new virtualenv. Run tests.
 
